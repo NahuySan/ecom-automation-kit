@@ -1,0 +1,103 @@
+/* Reproductor Flotante Corchazo */
+.ns-music-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    left: 20px;
+    background-color: #b20000;
+    color: #fff;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 24px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    z-index: 1000;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    animation: ns-pulse 2s infinite;
+}
+
+.ns-music-float:hover {
+    opacity: 0.9;
+    transform: scale(1.1);
+    color: #fff;
+}
+
+/* Reutilizamos la animación pulse que ya tenemos o la definimos si no está */
+@keyframes ns-pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Botón Flotante de WhatsApp */
+.ns-whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: #fff;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    z-index: 1000;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: ns-pulse 2s infinite;
+    transition: transform 0.3s ease;
+}
+
+.ns-whatsapp-float:hover {
+    transform: scale(1.1);
+    color: #fff;
+}
+
+@keyframes ns-pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Preloader Styles */
+#preloader {
+    position: fixed;
+    top: 0; 
+    left: 0;
+    width: 100vw; 
+    height: 100vh;
+    background: white;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease;
+}
+
+body.loaded #preloader {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#flower-animation {
+    width: 200px;
+    height: 200px;
+}
+
+/* Transfer Discount Styles */
+.ns-transfer-discount {
+    color: #D6C7B0;
+    border-radius: 10px 0px;
+    padding: 10px 0px;
+    font-size: 13px;
+    font-weight: bold;
+    display: block;
+    line-height: 1.2;
+}

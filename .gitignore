@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Archivos de configuración con datos sensibles
+catalog_config.json
+# Carpetas de datos locales
+fotos_crudas/
+fotos_finales/
+backups_ordenados/
